@@ -275,11 +275,6 @@ yarn-error.log*
 .DS_Store
 coverage/
 .vscode/
-/.wrangler/cache
-/.wrangler/state/v3/cache/miniflare-CacheObject
-/.wrangler/state/v3
-/.omo/run-continuation
-/.wrangler/tmp/pages-EppXz3
 /.omo/run-continuation
 /.wrangler
 /_worker.bundle
