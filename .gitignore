@@ -278,3 +278,4 @@ coverage/
 /.wrangler/cache
 /.wrangler/state/v3/cache/miniflare-CacheObject
 /.wrangler/state/v3
+/.omo/run-continuation
