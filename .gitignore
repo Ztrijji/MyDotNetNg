@@ -276,3 +276,6 @@ yarn-error.log*
 coverage/
 .vscode/
 /.wrangler/cache
+/.omo/run-continuation
+/.wrangler/state/v3
+/_worker.bundle
