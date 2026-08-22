@@ -276,3 +276,5 @@ yarn-error.log*
 coverage/
 .vscode/
 /.wrangler/cache
+/.wrangler/state/v3/cache/miniflare-CacheObject
+/.wrangler/state/v3
