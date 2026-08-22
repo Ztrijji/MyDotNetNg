@@ -275,7 +275,6 @@ yarn-error.log*
 .DS_Store
 coverage/
 .vscode/
-/.wrangler/cache
 /.omo/run-continuation
-/.wrangler/state/v3
+/.wrangler
 /_worker.bundle
